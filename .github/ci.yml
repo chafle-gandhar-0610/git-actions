@@ -1,0 +1,16 @@
+name: My First Github Actions
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+        steps:
+          -uses: actions/checkout@4
+          -name: Set up python
+          uses: 
+          with:
+            python-version: 
+          -name: Install Depen
+          
